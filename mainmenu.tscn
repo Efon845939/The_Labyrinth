@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://b5td2w4rgqcj0" path="res://png-text(5).png" id="7_lidg2"]
 [ext_resource type="Texture2D" uid="uid://dadmowedn87ds" path="res://abstract-background-dark-red-black-bright-dark-gradient_1065176-4811-551051085.jpg" id="8_dihg0"]
 [ext_resource type="PackedScene" uid="uid://dgv1hhqj53gcx" path="res://fadetransition.tscn" id="9_rqglp"]
+[ext_resource type="Texture2D" path="res://cobweb_corner.png" id="10_cobweb"]
 
 [node name="mainmenu" type="Node2D" unique_id=1685055855]
 script = ExtResource("1_cmhrf")
@@ -54,6 +55,12 @@ show_behind_parent = true
 position = Vector2(449.00012, 451)
 scale = Vector2(1.4392971, 2.1546762)
 texture = ExtResource("8_dihg0")
+
+[node name="CobwebTopRight" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.35)
+position = Vector2(820, 120)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("10_cobweb")
 
 [node name="Fade_transition" parent="." unique_id=1773225712 instance=ExtResource("9_rqglp")]
 visible = false
